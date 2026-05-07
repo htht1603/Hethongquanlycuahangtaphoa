@@ -1,4 +1,4 @@
-HỆ THỐNG QUẢN LÝ CỬA HÀNG TẠP HÓA (
+HỆ THỐNG QUẢN LÝ CỬA HÀNG TẠP HÓA 
 
 Dự án này lưu trữ toàn bộ hồ sơ, tài liệu phân tích nghiệp vụ và thiết kế hệ thống cho phần mềm  **Quản lý cửa hàng tạp hóa**. Dự án được thực hiện bởi nhóm **49K142.06**, đi qua đầy đủ các giai đoạn từ việc khảo sát thực tế, 
 thu thập yêu cầu cho đến khi mô hình hóa quy trình nghiệp vụ và thiết kế giao diện (UI/UX).
